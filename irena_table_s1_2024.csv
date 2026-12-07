@@ -1,0 +1,8 @@
+technology,installed_cost_2010_usd_kw,installed_cost_2024_usd_kw,installed_cost_change_pct,capacity_factor_2010_pct,capacity_factor_2024_pct,capacity_factor_change_pct,lcoe_2010_usd_kwh,lcoe_2024_usd_kwh,lcoe_2010_usd_mwh,lcoe_2024_usd_mwh,lcoe_change_pct
+Bioenergy,3082,3242,5,72,73,1,0.086,0.087,86,87,1
+Geothermal,3083,4015,30,87,88,1,0.055,0.06,55,60,9
+Hydropower,1494,2267,52,44,48,9,0.044,0.057,44,57,30
+Solar PV,5283,691,-87,15,17,13,0.417,0.043,417,43,-90
+CSP,10703,3677,-66,30,41,37,0.402,0.092,402,92,-77
+Onshore wind,2324,1041,-55,27,34,26,0.113,0.034,113,34,-70
+Offshore wind,5518,2852,-48,38,42,11,0.208,0.079,208,79,-62

@@ -1,0 +1,8 @@
+reactor_design,country,project,construction_start,planned_years,ex_post_raw,ex_post_years,power_raw,units,unit_capacity_mwe,total_capacity_mwe,initial_budget_usd_kwe,actual_cost_raw,actual_cost_usd_kwe,included_in_slide4
+AP 1000,China,"Sanmen 1, 2",2009,5.0,9,9.0,2 x 1 000,2,1000,2000,2044,3 154,3154.0,True
+AP 1000,United States,"Vogtle 3, 4",2013,4.0,8/9*,8.5,2 x 1 117,2,1117,2234,4300,8 600,8600.0,True
+APR 1400,Korea,"Shin Kori 3, 4",2008,5.0,8/10,9.0,2 x 1 340,2,1340,2680,1828,2 410,2410.0,True
+EPR,Finland,Olkiluoto 3,2005,5.0,16*,16.0,1 x 1 630,1,1630,1630,2020,>5 723,5723.0,True
+EPR,France,Flamanville 3,2007,5.0,15*,15.0,1 x 1 600,1,1600,1600,1886,8 620,8620.0,True
+EPR,China,"Taishan 1, 2",2009,4.5,9,9.0,2 x 1 660,2,1660,3320,1960,3 222,3222.0,True
+VVER 1200,Russia,Novovoronezh II-1 & 2,2008,4.0,8/10,9.0,2 x 1 114,2,1114,2228,2244,**,,False
